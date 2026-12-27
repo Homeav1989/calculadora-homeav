@@ -1,3 +1,4 @@
+import { marca } from './canal';
 import { kits, alternatives, microphones, tvConnection, cableRoll, cleanProductUrl, ROLL_METERS, ROLL_PRICE, type Family, type Kit, type MicrophoneId } from '../data/kits';
 import { colorsOf, variantId, type Color } from '../data/shop';
 export type Mount = 'pared' | 'cielo' | 'colgante' | 'jardinera';
@@ -119,7 +120,7 @@ export function cartUrl(spaces:Space[]):string|null {
   add(kitId,1);
   for(const l of q.lines){const id=variantId(l.handle,s.color,false);if(!id)return null;add(id,l.quantity);}
  }
- return items.size?`https://homeav.cl/cart/${[...items].map(([id,n])=>`${id}:${n}`).join(',')}?storefront=true&utm_source=calculadora&utm_medium=app&utm_campaign=calculadora-sonorizacion`:null;
+ return items.size?`https://homeav.cl/cart/${[...items].map(([id,n])=>`${id}:${n}`).join(',')}?storefront=true&${marca()}`:null;
 }
 export function warnings(space:Space):string[] {const h=parseMeters(space.height);return [h>3?'Sobre 3 m el trabajo puede necesitar plataforma elevadora, se cotiza aparte':'',h>4&&(space.mount==='pared'||space.mount==='cielo')?'Con esta altura conviene mirar parlantes colgantes':'',space.mount==='cielo'?'Necesita cielo americano o falso con espacio arriba':'',space.mount==='colgante'&&h<3?'Quedarían muy bajos: mejor pared o cielo':''].filter(Boolean);}
 export function summary(spaces:Space[]):string {

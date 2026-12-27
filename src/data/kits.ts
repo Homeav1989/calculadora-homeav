@@ -1,3 +1,4 @@
+import { marca } from '../lib/canal';
 export type Family = 'economico' | '100v' | 'microfono' | 'cielo' | 'colgante' | 'jardinera';
 export interface Kit { speakers: number; handle: string; equipment: number; installed: number | null; range: string; cable: number; zones: number; name?: string }
 type Row = [number, string, number, number | null, string, number, number];
@@ -18,7 +19,7 @@ export const alternatives: Kit[] = [
 ];
 export const ROLL_PRICE = 29990;
 export const ROLL_METERS = 90;
-export const productUrl = (handle: string) => `https://homeav.cl/products/${handle}?utm_source=calculadora&utm_medium=app&utm_campaign=calculadora-sonorizacion`;
+export const productUrl = (handle: string) => `https://homeav.cl/products/${handle}?${marca()}`;
 
 export const microphones = [
  {id:'none',name:'Sin micrófono',handle:'',price:0},
