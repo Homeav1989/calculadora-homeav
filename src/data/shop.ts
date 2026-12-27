@@ -1,0 +1,62 @@
+/** Fotos y variantes de Shopify (21-12-2026). variants: [solo equipos, con instalación] */
+export type Color = 'Blanco' | 'Negro';
+interface ShopItem {image:string; variants:Partial<Record<Color|'Único',[string,string|null]>>; colorImages?:Partial<Record<Color,string>>}
+export const shop: Record<string,ShopItem> = {
+ 'kit-musica-ambiental-2-parlantes': {image:'sdsad.png?v=1772632061',variants:{Blanco:['50208226345255','52735089606951'],Negro:['50208226378023','52735089639719']},colorImages:{Blanco:'h.jpg?v=1772632061',Negro:'upsclae.png?v=1772632061'}},
+ 'kit-de-musica-ambiental-4-parlantes-sin-instalacion': {image:'Kit_real_4_parlantes.jpg?v=1775531257',variants:{Negro:['50211462971687','52735086952743'],Blanco:['50211463004455','52735086985511']},colorImages:{Blanco:'ff_upscaled_70068331-9d9c-4c2d-9f15-81274f8b6500.png?v=1775531257',Negro:'d_upscaled_2122c172-92f6-496a-bc5d-0d331596d9bb.png?v=1775531257'}},
+ 'kit-de-musica-ambiental-6-parlantes-sin-instalacion': {image:'ChatGPT_Image_3_mar_2026_23_21_42.png?v=1772591938',variants:{Blanco:['50211503636775','52735087018279'],Negro:['50211503669543','52735087051047']},colorImages:{Blanco:'ChatGPT_Image_1_sept_2026_22_53_30_1.png?v=1788317648',Negro:'ChatGPT_Image_1_sept_2026_22_53_30_2.png?v=1788317647'}},
+ 'kit-de-musica-ambiental-8-parlantes-sin-instalacion': {image:'image.png?v=1772590185',variants:{Blanco:['50211504095527','52735087083815'],Negro:['50211504128295','52735087116583']},colorImages:{Blanco:'ChatGPT_Image_31_ago_2026_01_25_55_1.png?v=1788153971',Negro:'ChatGPT_Image_31_ago_2026_01_25_55_2.png?v=1788153971'}},
+ 'kit-musica-ambiental-2-parlantes-exterior': {image:'ChatGPTImage21may2026_23_59_13.png?v=1779422869',variants:{Blanco:['51421664117031','52735089672487'],Negro:['51421664149799','52735089705255']},colorImages:{Negro:'ChatGPTImage22may2026_00_01_13.png?v=1779422869'}},
+ 'set-musica-ambiental-4-parlantes-exterior': {image:'Sistema_de_audio_Home_Av.png?v=1775707607',variants:{Negro:['50263468474663','52735087214887'],Blanco:['50263468507431','52735087247655']},colorImages:{Negro:'ChatGPT_Image_9_abr_2026_00_04_05.png?v=1775707607'}},
+ 'kit-musica-ambiental-6-parlantes-reforzado': {image:'ChatGPTImage16jul2026_23_50_38.png?v=1784260312',variants:{Negro:['51656484421927','52735087280423'],Blanco:['51656484454695','52735087313191']},colorImages:{Negro:'ChatGPT_Image_17_jul_2026_00_13_31.png?v=1784261641'}},
+ 'kit-musica-ambiental-8-parlantes-reforzado': {image:'ChatGPTImage17jul2026_00_18_59_1.png?v=1784262505',variants:{Negro:['51656514928935','52735087345959'],Blanco:['51656514961703','52735087378727']},colorImages:{Negro:'ChatGPT_Image_17_jul_2026_00_19_00_2.png?v=1784262533'}},
+ 'kit-de-audio-10-parlantes': {image:'asas.png?v=1774285306',variants:{Negro:['50210779726119','52735087149351'],Blanco:['50210779758887','52735087182119']}},
+ 'kit-de-voceo-4-parlantes': {image:'Clienta_feliz_con_su_kit_de_4_palrantes_1.png?v=1774226922',variants:{Negro:['50172991996199','52735087542567'],Blanco:['50172992028967','52735087575335']}},
+ 'kit-de-voceo-6-parlantes': {image:'ChatGPT_Image_4_mar_2026_01_24_08.png?v=1772598288',variants:{Blanco:['51098993033511','52735087411495'],Negro:['51098995622183','52735087444263']},colorImages:{Blanco:'upscaled_sg_jpeg_f5334527-4267-43ec-84dd-ecd3b6b70ee5.png?v=1772598288',Negro:'upscaled_WhatsApp_Image_2026-03-04_at_00_00_21_jpeg_4fd948b9-e6cd-47de-8055-e81489194330.png?v=1772598288'}},
+ 'kit-de-voceo-8-parlantes': {image:'ChatGPT_Image_4_mar_2026_01_32_42.png?v=1772598821',variants:{Negro:['51099017773351','52735087935783'],Blanco:['51099017806119','52735087968551']},colorImages:{Blanco:'upscaled_f.jpg?v=1772598821',Negro:'upscaled_WhatsApp_Image_2026-03-04_at_00.00.20.jpg?v=1772598821'}},
+ 'kit-musica-ambiental-4-parlantes-cielo': {image:'asas_1519c649-b075-47aa-8168-011be7691d2f.png?v=1774405441',variants:{Único:['50331278737703','52735087509799']}},
+ 'kit-musica-ambiental-6-parlantes-cielo': {image:'Clienta_feliz_con_su_kit_de_4_palrantes_dec76102-359a-40fc-b42e-1e6dc94041b5.png?v=1774402801',variants:{Único:['50211555246375','52735087804711']}},
+ 'kit-musica-ambiental-8-parlantes-cielo': {image:'dd.jpg?v=1775446405',variants:{Único:['50332346056999','52735087903015']}},
+ 'kit-musica-ambiental-10-parlantes-cielo': {image:'sdsd_1265deb9-326b-435f-8c67-3a62d5a90a79.png?v=1774404556',variants:{Único:['50269123084583','52735089803559']}},
+ 'kit-4-parlantes-ambientales-colgantes': {image:'ChatGPTImage19jul2026_01_18_31_2.png?v=1784440710',variants:{Único:['51667176456487','52735087608103']}},
+ 'kit-6-parlantes-ambientales-colgantes': {image:'kit-6-parlantes-colgantes-home-av.png?v=1793801600',variants:{Único:['52526966112551','52735087837479']}},
+ 'kit-8-parlantes-ambientales-colgantes': {image:'ChatGPTImage20jul2026_21_42_11.png?v=1784601597',variants:{Único:['51682529607975','52735088001319']}},
+ 'kit-4-parlantes-jardinera-exterior': {image:'kit-4-parlantes-jardinera-home-av.jpg?v=1795750764',variants:{Único:['52725441757479',null]}},
+ 'kit-6-parlantes-jardinera-exterior': {image:'kit-6-parlantes-jardinera-home-av.jpg?v=1795750763',variants:{Único:['52725441823015',null]}},
+ 'kit-exterior-2-parlantes-jardinera-2-murales': {image:'kit-2-jardineras-2-murales-exterior-home-av.jpg?v=1795750764',variants:{Único:['52725441790247',null]}},
+ 'set-musica-2-1-ambiental-retail': {image:'Sistema_de_audio_en_casaa_9305cd75-e07c-460b-82d3-8f6e6143b115.png?v=1775703882',variants:{Negro:['50487615324455','52735089738023'],Blanco:['50487615357223','52735089770791']},colorImages:{Negro:'Sistema_de_audio_en_casa_75d382db-86c4-463c-b000-734bca82352f.png?v=1775703882'}},
+ 'kit-musica-4-1-ambiental-retail-250-w': {image:'asd.png?v=1775705911',variants:{Negro:['50490331103527','52735087739175'],Blanco:['50490331136295','52735087771943']},colorImages:{Negro:'ChatGPT_Image_8_abr_2026_23_35_01.png?v=1775705911'}},
+ 'kit-musica-ambiental-4-parlantes-inalambrico-novik': {image:'ChatGPTImage12ago2026_11_59_17.png?v=1786551440',variants:{Único:['51865296273703','52735087640871']}},
+ 'microfono-de-mano-fiddler-con-cable-4-mts': {image:'10_859d9749-0519-4d1e-ada6-ff576c1a6731.png?v=1722038573',variants:{Único:['48886491808039',null]}},
+ 'microfono-cuello-de-ganso-condensador-novik-fnk10': {image:'ChatGPTImage13ago2026_08_22_18_1.png?v=1786624559',variants:{Único:['51871474975015',null]}},
+ 'microfono-inalambrico-profesional-skp-mini-i': {image:'Disenosintitulo_8_11c24391-73bb-4351-9874-6e90f8250d97.png?v=1762312732',variants:{Único:['50626365194535',null]}},
+ 'microfono-doble-inalambrico-skp-uhf-300d': {image:'57e90a41-3fef-4b4b-a3bb-127a01038f9c.webp?v=1772225418',variants:{Único:['51078896812327',null]}},
+ 'kit-microfono-inalambrico-skp-uhf-700pro': {image:'SKP_UHF700PRO_04_1000x1000_2a6e6b04-d101-4a52-a6f9-ff46e3137635.jpg?v=1787030216',variants:{Único:['51888055583015',null]}},
+ 'conversor-audio-digital-analogo-optico-rca': {image:'portada.jpg?v=1797776302',variants:{Único:['53556278984999',null]}},
+ 'rollo-cable-parlante-2x16-awg-90-mts': {image:'11_d90d3164-da07-4db7-a189-713d452f602b.png?v=1722038576',variants:{Único:['48886491873575',null]}},
+};
+export const remoteVariants: Record<string,Partial<Record<Color|'Único',string>>> = {
+ 'kit-musica-ambiental-2-parlantes':{Blanco:'53626881278247',Negro:'53626881311015'},
+ 'kit-de-musica-ambiental-4-parlantes-sin-instalacion':{Negro:'53626866172199',Blanco:'53626866204967'},
+ 'kit-de-musica-ambiental-6-parlantes-sin-instalacion':{Blanco:'53626880688423',Negro:'53626880721191'},
+ 'kit-de-musica-ambiental-8-parlantes-sin-instalacion':{Blanco:'53626880950567',Negro:'53626880983335'},
+ 'kit-musica-ambiental-2-parlantes-exterior':{Blanco:'53626882425127',Negro:'53626882457895'},
+ 'set-musica-ambiental-4-parlantes-exterior':{Negro:'53626881638695',Blanco:'53626881671463'},
+ 'kit-musica-ambiental-6-parlantes-reforzado':{Negro:'53626882523431',Blanco:'53626882556199'},
+ 'kit-musica-ambiental-8-parlantes-reforzado':{Negro:'53626882588967',Blanco:'53626882621735'},
+ 'kit-de-audio-10-parlantes':{Negro:'53626881409319',Blanco:'53626881442087'},
+ 'kit-de-voceo-4-parlantes':{Negro:'53626881147175',Blanco:'53626881179943'},
+ 'kit-de-voceo-6-parlantes':{Blanco:'53626880786727',Negro:'53626880819495'},
+ 'kit-de-voceo-8-parlantes':{Negro:'53626882326823',Blanco:'53626882359591'},
+ 'kit-musica-ambiental-4-parlantes-cielo':{Único:'53626881835303'},
+ 'kit-musica-ambiental-6-parlantes-cielo':{Único:'53626881507623'},
+ 'kit-musica-ambiental-8-parlantes-cielo':{Único:'53626881999143'},
+ 'kit-musica-ambiental-10-parlantes-cielo':{Único:'53626881802535'},
+ 'kit-4-parlantes-ambientales-colgantes':{Único:'53626882687271'},
+ 'kit-6-parlantes-ambientales-colgantes':{Único:'53626882883879'},
+ 'kit-8-parlantes-ambientales-colgantes':{Único:'53626882752807'},
+};
+const FILES='https://cdn.shopify.com/s/files/1/0885/5633/9495/files/';
+export const colorsOf = (handle:string):Color[] => (['Blanco','Negro'] as Color[]).filter(c=>shop[handle]?.variants[c]);
+export const photoUrl = (handle:string,color:Color,width=640) => {const item=shop[handle];return item?`${FILES}${item.colorImages?.[color]??item.image}&width=${width}`:'';};
+export const variantId = (handle:string,color:Color,installed:boolean,remote=false) => {if(installed&&remote)return remoteVariants[handle]?.[color]??remoteVariants[handle]?.['Único']??null;const v=shop[handle]?.variants,pair=v?.[color]??v?.['Único'];return pair?.[installed?1:0]??null;};
