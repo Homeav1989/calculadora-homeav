@@ -54,3 +54,5 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;font-family:'P
 /* Logo oficial recortado */
 .logo-crop{height:auto;overflow:visible}
 .logo-crop img{width:100%;height:auto;transform:none;object-fit:contain}
+
+.cable-summary .cable-place{margin-top:6px}.cable-place a{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px}
